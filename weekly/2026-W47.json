@@ -1,0 +1,42 @@
+{
+  "week_id": "2026-W47",
+  "starts_at": "2026-11-16T00:00:00+07:00",
+  "ends_at": "2026-11-23T00:00:00+07:00",
+  "finalized": true,
+  "generated_at": "2026-12-16T19:57:51.803Z",
+  "entries": [
+    {
+      "rank": 1,
+      "username": "reviewer",
+      "display_name": "reviewer",
+      "avatar_url": null,
+      "submitted_points": 29,
+      "approved_points": 6,
+      "verification_points": 0,
+      "combined": 35,
+      "is_verifier": true
+    },
+    {
+      "rank": 2,
+      "username": "ibnul_mutaki",
+      "display_name": "Ibnul Mutaki",
+      "avatar_url": null,
+      "submitted_points": 28,
+      "approved_points": 2,
+      "verification_points": 0,
+      "combined": 30,
+      "is_verifier": false
+    },
+    {
+      "rank": 3,
+      "username": "root_user",
+      "display_name": "root",
+      "avatar_url": null,
+      "submitted_points": 10,
+      "approved_points": 0,
+      "verification_points": 0,
+      "combined": 10,
+      "is_verifier": true
+    }
+  ]
+}
