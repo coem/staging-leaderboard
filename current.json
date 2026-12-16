@@ -1,116 +1,19 @@
 {
-  "week_id": "2026-W47",
-  "starts_at": "2026-11-16T00:00:00+07:00",
-  "ends_at": "2026-11-23T00:00:00+07:00",
+  "week_id": "2026-W51",
+  "starts_at": "2026-12-14T00:00:00+07:00",
+  "ends_at": "2026-12-21T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-11-17T11:00:00Z",
+  "generated_at": "2026-12-16T19:57:51.803Z",
   "entries": [
     {
       "rank": 1,
-      "username": "pak_saloy",
-      "avatar_url": null,
-      "contributions": 32,
-      "verifications": 23,
-      "combined": 55,
-      "is_verifier": true
-    },
-    {
-      "rank": 2,
-      "username": "reviewer",
-      "avatar_url": null,
-      "contributions": 28,
-      "verifications": 19,
-      "combined": 47,
-      "is_verifier": true
-    },
-    {
-      "rank": 3,
-      "username": "admin_user",
-      "avatar_url": null,
-      "contributions": 26,
-      "verifications": 17,
-      "combined": 43,
-      "is_verifier": true
-    },
-    {
-      "rank": 4,
-      "username": "ibnul_mutaki",
-      "avatar_url": null,
-      "contributions": 34,
-      "verifications": 5,
-      "combined": 39,
-      "is_verifier": false
-    },
-    {
-      "rank": 5,
       "username": "contributor",
+      "display_name": "contributor",
       "avatar_url": null,
-      "contributions": 30,
-      "verifications": 5,
-      "combined": 35,
-      "is_verifier": false
-    },
-    {
-      "rank": 6,
-      "username": "rosnah",
-      "avatar_url": null,
-      "contributions": 24,
-      "verifications": 4,
-      "combined": 28,
-      "is_verifier": false
-    },
-    {
-      "rank": 7,
-      "username": "aminah",
-      "avatar_url": null,
-      "contributions": 22,
-      "verifications": 3,
-      "combined": 25,
-      "is_verifier": false
-    },
-    {
-      "rank": 8,
-      "username": "hasan_sambas",
-      "avatar_url": null,
-      "contributions": 20,
-      "verifications": 3,
-      "combined": 23,
-      "is_verifier": false
-    },
-    {
-      "rank": 9,
-      "username": "nurul",
-      "avatar_url": null,
-      "contributions": 18,
-      "verifications": 3,
-      "combined": 21,
-      "is_verifier": false
-    },
-    {
-      "rank": 10,
-      "username": "bujang_darat",
-      "avatar_url": null,
-      "contributions": 16,
-      "verifications": 2,
-      "combined": 18,
-      "is_verifier": false
-    },
-    {
-      "rank": 11,
-      "username": "mayang",
-      "avatar_url": null,
-      "contributions": 14,
-      "verifications": 2,
-      "combined": 16,
-      "is_verifier": false
-    },
-    {
-      "rank": 12,
-      "username": "jawi_kecil",
-      "avatar_url": null,
-      "contributions": 12,
-      "verifications": 2,
-      "combined": 14,
+      "submitted_points": 10,
+      "approved_points": 0,
+      "verification_points": 0,
+      "combined": 10,
       "is_verifier": false
     }
   ]
